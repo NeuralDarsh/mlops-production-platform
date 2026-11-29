@@ -144,6 +144,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `llm_token_bucket_limiter.py` : An MLOps LLM serving and capacity governance utility in Python implementing continuous token-bucket replenishment, pre-flight prompt/completion reservation, early-EOS token refunds, and deficit Retry-After calculation.
 * **プロジェクト名:** `llm_token_bucket_limiter.py` : 連続トークンバケット補充、事前プロンプト・生成トークン予約、早期EOSトークン返還、および不足分Retry-After計算を実装する、PythonベースのMLOps LLMサービングおよび容量制御用ユーティリティ。
 
+### Automated Dynamic Inference Micro-Batcher & Deadline Scheduler :
+* **Project Name:** `dynamic_micro_batcher.py` : An MLOps inference serving utility in Python implementing dual-trigger dynamic micro-batching (max batch capacity and latency deadline timeouts) with per-request Future demultiplexing.
+* **プロジェクト名:** `dynamic_micro_batcher.py` : リクエストごとのFuture逆多重化を備え、デュアルトリガー動的マイクロバッチ処理（最大バッチ容量とレイテンシ期限タイムアウト）を実装する、PythonベースのMLOps推論サービング用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
