@@ -148,6 +148,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `dynamic_micro_batcher.py` : An MLOps inference serving utility in Python implementing dual-trigger dynamic micro-batching (max batch capacity and latency deadline timeouts) with per-request Future demultiplexing.
 * **プロジェクト名:** `dynamic_micro_batcher.py` : リクエストごとのFuture逆多重化を備え、デュアルトリガー動的マイクロバッチ処理（最大バッチ容量とレイテンシ期限タイムアウト）を実装する、PythonベースのMLOps推論サービング用ユーティリティ。
 
+### Automated Shadow Deployment Traffic Mirror & Divergence Auditor :
+* **Project Name:** `shadow_traffic_mirror.py` : An MLOps safe rollout and validation utility in Python implementing asynchronous fire-and-forget traffic mirroring, fault-isolated shadow execution, and champion-challenger prediction divergence auditing.
+* **プロジェクト名:** `shadow_traffic_mirror.py` : 非同期ファイア・アンド・フォーゲットのトラフィックミラーリング、障害分離されたシャドウ実行、およびチャンピオン・チャレンジャー間の予測乖離監査を実装する、PythonベースのMLOps安全ロールアウトおよび検証用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
