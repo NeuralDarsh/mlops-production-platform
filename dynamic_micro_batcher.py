@@ -6,7 +6,6 @@ import time
 from dataclasses import dataclass
 from typing import Any, Callable, Coroutine, Dict, List, Optional
 
-
 @dataclass
 class BatchItem:
     """Represents a single queued inference request paired with its caller Future."""
@@ -14,7 +13,6 @@ class BatchItem:
     payload: List[float]
     enqueued_at: float
     future: asyncio.Future
-
 
 class DynamicMicroBatcher:
     """
