@@ -16,7 +16,7 @@ class ShadowTrafficMirror:
         primary_model_fn: Callable[[Dict[str, Any]], Coroutine[Any, Any, Dict[str, Any]]],
         shadow_model_fn: Callable[[Dict[str, Any]], Coroutine[Any, Any, Dict[str, Any]]],
         mirror_sample_rate: float = 1.0,
-        shadow_timeout_sec: float = 0.25,
+        shadow_timeout_sec: float = 0.25, 
         divergence_threshold: float = 0.05
     ):
         if not (0.0 <= mirror_sample_rate <= 1.0):
