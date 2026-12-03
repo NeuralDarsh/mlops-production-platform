@@ -152,6 +152,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `shadow_traffic_mirror.py` : An MLOps safe rollout and validation utility in Python implementing asynchronous fire-and-forget traffic mirroring, fault-isolated shadow execution, and champion-challenger prediction divergence auditing.
 * **プロジェクト名:** `shadow_traffic_mirror.py` : 非同期ファイア・アンド・フォーゲットのトラフィックミラーリング、障害分離されたシャドウ実行、およびチャンピオン・チャレンジャー間の予測乖離監査を実装する、PythonベースのMLOps安全ロールアウトおよび検証用ユーティリティ。
 
+### Automated Canary Rollout Controller & Sticky Traffic Splitter :
+* **Project Name:** `canary_rollout_controller.py` : An MLOps progressive delivery utility in Python implementing SHA-256 sticky-session traffic splitting, stepwise canary stage promotion, and automated error-rate/latency rollback guardrails.
+* **プロジェクト名:** `canary_rollout_controller.py` : SHA-256スティッキーセッショントラフィック分割、段階的カナリアステージ昇格、およびエラー率・レイテンシに基づく自動ロールバックガードレールを実装する、PythonベースのMLOps段階的デリバリー用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
