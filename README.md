@@ -156,6 +156,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `canary_rollout_controller.py` : An MLOps progressive delivery utility in Python implementing SHA-256 sticky-session traffic splitting, stepwise canary stage promotion, and automated error-rate/latency rollback guardrails.
 * **プロジェクト名:** `canary_rollout_controller.py` : SHA-256スティッキーセッショントラフィック分割、段階的カナリアステージ昇格、およびエラー率・レイテンシに基づく自動ロールバックガードレールを実装する、PythonベースのMLOps段階的デリバリー用ユーティリティ。
 
+### Automated Population Stability Index (PSI) & Drift Detector :
+* **Project Name:** `feature_drift_psi_detector.py` : An MLOps observability and continuous training utility in Python implementing quantile baseline binning, Population Stability Index (PSI) divergence calculation, and automated retraining triggers.
+* **プロジェクト名:** `feature_drift_psi_detector.py` : 分位数ベースラインビニング、母集団安定性指数（PSI）乖離計算、および自動再学習トリガーを実装する、PythonベースのMLOps可観測性および継続的トレーニング用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
