@@ -160,6 +160,14 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `feature_drift_psi_detector.py` : An MLOps observability and continuous training utility in Python implementing quantile baseline binning, Population Stability Index (PSI) divergence calculation, and automated retraining triggers.
 * **プロジェクト名:** `feature_drift_psi_detector.py` : 分位数ベースラインビニング、母集団安定性指数（PSI）乖離計算、および自動再学習トリガーを実装する、PythonベースのMLOps可観測性および継続的トレーニング用ユーティリティ。
 
+### Automated Two-Sample KS & Wasserstein-1 Drift Engine :
+* **Project Name:** `ks_wasserstein_drift_engine.py` : An MLOps statistical observability utility in Python implementing non-parametric two-sample Kolmogorov-Smirnov supremum testing, asymptotic Smirnov p-values, and 1D Wasserstein Earth Mover's Distance calculation.
+* **プロジェクト名:** `ks_wasserstein_drift_engine.py` : ノンパラメトリック2標本コルモゴロフ・スミルノフ上限検定、漸近スミルノフp値、および1次元ワッサースタイン距離（Earth Mover's Distance）計算を実装する、PythonベースのMLOps統計的可観測性用ユーティリティ。
+
+### Automated Embedding Space Drift & Fréchet Distance Auditor :
+* **Project Name:** `embedding_drift_auditor.py` : An MLOps vector and LLM observability utility in Python implementing high-dimensional centroid cosine drift, diagonal Fréchet Embedding Distance (FED), and L2 norm collapse auditing.
+* **プロジェクト名:** `embedding_drift_auditor.py` : 高次元重心コサイン漂流、対角フレシェ埋め込み距離（FED）、およびL2ノルム崩壊監査を実装する、PythonベースのMLOpsベクトルおよびLLM可観測性用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
