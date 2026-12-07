@@ -168,6 +168,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `embedding_drift_auditor.py` : An MLOps vector and LLM observability utility in Python implementing high-dimensional centroid cosine drift, diagonal Fréchet Embedding Distance (FED), and L2 norm collapse auditing.
 * **プロジェクト名:** `embedding_drift_auditor.py` : 高次元重心コサイン漂流、対角フレシェ埋め込み距離（FED）、およびL2ノルム崩壊監査を実装する、PythonベースのMLOpsベクトルおよびLLM可観測性用ユーティリティ。
 
+### Automated ADWIN & Page-Hinkley Online Concept Drift Detector :
+* **Project Name:** `online_concept_drift_detector.py` : A streaming MLOps observability utility in Python implementing sequential Page-Hinkley change-point detection and Hoeffding-bounded Adaptive Windowing (ADWIN) with automatic stale-history pruning.
+* **プロジェクト名:** `online_concept_drift_detector.py` : 逐次ページ・ヒンクリー変化点検出と、古い履歴の自動枝刈りを備えたヘフディング境界適応ウィンドウ（ADWIN）を実装する、PythonベースのストリーミングMLOps可観測性用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
