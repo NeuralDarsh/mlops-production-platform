@@ -172,6 +172,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `online_concept_drift_detector.py` : A streaming MLOps observability utility in Python implementing sequential Page-Hinkley change-point detection and Hoeffding-bounded Adaptive Windowing (ADWIN) with automatic stale-history pruning.
 * **プロジェクト名:** `online_concept_drift_detector.py` : 逐次ページ・ヒンクリー変化点検出と、古い履歴の自動枝刈りを備えたヘフディング境界適応ウィンドウ（ADWIN）を実装する、PythonベースのストリーミングMLOps可観測性用ユーティリティ。
 
+### Automated T-Digest Quantile Estimator & Multi-Window SLO Burn Monitor :
+* **Project Name:** `slo_tdigest_burn_rate_engine.py` : An MLOps production observability and SRE utility in Python implementing bounded-memory T-Digest streaming tail quantiles (p50/p95/p99) and Google SRE multi-window error-budget burn-rate alerting.
+* **プロジェクト名:** `slo_tdigest_burn_rate_engine.py` : 制限付きメモリのT-Digestストリーミングテール分位数（p50/p95/p99）およびGoogle SREマルチウィンドウエラーバジェットバーンレートアラートを実装する、PythonベースのMLOps本番可観測性およびSRE用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
