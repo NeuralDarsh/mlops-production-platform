@@ -176,6 +176,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `slo_tdigest_burn_rate_engine.py` : An MLOps production observability and SRE utility in Python implementing bounded-memory T-Digest streaming tail quantiles (p50/p95/p99) and Google SRE multi-window error-budget burn-rate alerting.
 * **プロジェクト名:** `slo_tdigest_burn_rate_engine.py` : 制限付きメモリのT-Digestストリーミングテール分位数（p50/p95/p99）およびGoogle SREマルチウィンドウエラーバジェットバーンレートアラートを実装する、PythonベースのMLOps本番可観測性およびSRE用ユーティリティ。
 
+### Automated Three-State Circuit Breaker & Jitter Retry Engine :
+* **Project Name:** `circuit_breaker_retry_engine.py` : An MLOps fault-tolerance and resilience utility in Python implementing a CLOSED/OPEN/HALF_OPEN circuit breaker, full-jitter exponential backoff retries, and automated fallback degradation.
+* **プロジェクト名:** `circuit_breaker_retry_engine.py` : CLOSED/OPEN/HALF_OPENサーキットブレーカー、フルジッター指数バックオフリトライ、および自動フォールバック縮退を実装する、PythonベースのMLOps耐障害性およびレジリエンス用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
