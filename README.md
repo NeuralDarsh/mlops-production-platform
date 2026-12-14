@@ -180,6 +180,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `circuit_breaker_retry_engine.py` : An MLOps fault-tolerance and resilience utility in Python implementing a CLOSED/OPEN/HALF_OPEN circuit breaker, full-jitter exponential backoff retries, and automated fallback degradation.
 * **プロジェクト名:** `circuit_breaker_retry_engine.py` : CLOSED/OPEN/HALF_OPENサーキットブレーカー、フルジッター指数バックオフリトライ、および自動フォールバック縮退を実装する、PythonベースのMLOps耐障害性およびレジリエンス用ユーティリティ。
 
+### Automated Semaphore Bulkhead Isolation & Load-Shedding Gateway :
+* **Project Name:** `bulkhead_load_shedder.py` : An MLOps fault-isolation and backpressure utility in Python implementing per-model semaphore bulkhead compartments, bounded wait queues, and adaptive HTTP 503 load shedding.
+* **プロジェクト名:** `bulkhead_load_shedder.py` : モデルごとのセマフォバルクヘッド区画、制限付き待機キュー、および適応型HTTP 503ロードシェディングを実装する、PythonベースのMLOps障害分離およびバックプレッシャー用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
