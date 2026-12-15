@@ -184,6 +184,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `bulkhead_load_shedder.py` : An MLOps fault-isolation and backpressure utility in Python implementing per-model semaphore bulkhead compartments, bounded wait queues, and adaptive HTTP 503 load shedding.
 * **プロジェクト名:** `bulkhead_load_shedder.py` : モデルごとのセマフォバルクヘッド区画、制限付き待機キュー、および適応型HTTP 503ロードシェディングを実装する、PythonベースのMLOps障害分離およびバックプレッシャー用ユーティリティ。
 
+### Automated W3C Distributed Tracer & Critical-Path Span Profiler :
+* **Project Name:** `distributed_trace_profiler.py` : An MLOps observability and APM utility in Python implementing W3C `traceparent` header propagation, causal parent-child span trees, and exclusive self-time bottleneck attribution.
+* **プロジェクト名:** `distributed_trace_profiler.py` : W3C `traceparent`ヘッダー伝播、因果親子スパンツリー、および排他的セルフタイムボトルネック帰属分析を実装する、PythonベースのMLOps可観測性およびAPM用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
