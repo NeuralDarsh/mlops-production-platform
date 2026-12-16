@@ -188,6 +188,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `distributed_trace_profiler.py` : An MLOps observability and APM utility in Python implementing W3C `traceparent` header propagation, causal parent-child span trees, and exclusive self-time bottleneck attribution.
 * **プロジェクト名:** `distributed_trace_profiler.py` : W3C `traceparent`ヘッダー伝播、因果親子スパンツリー、および排他的セルフタイムボトルネック帰属分析を実装する、PythonベースのMLOps可観測性およびAPM用ユーティリティ。
 
+### Automated Tail-Based Trace Sampler & Anomaly Span Collector :
+* **Project Name:** `tail_based_trace_sampler.py` : An MLOps observability cost-governance utility in Python implementing stateful trace buffering, 100% tail-based retention for errors and latency outliers, and deterministic hash sampling for healthy traffic.
+* **プロジェクト名:** `tail_based_trace_sampler.py` : ステートフルなトレースバッファリング、エラーおよびレイテンシ外れ値の100%テールベース保持、および正常トラフィックに対する決定論的ハッシュサンプリングを実装する、PythonベースのMLOps可観測性コスト管理ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
