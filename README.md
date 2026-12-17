@@ -192,6 +192,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `tail_based_trace_sampler.py` : An MLOps observability cost-governance utility in Python implementing stateful trace buffering, 100% tail-based retention for errors and latency outliers, and deterministic hash sampling for healthy traffic.
 * **プロジェクト名:** `tail_based_trace_sampler.py` : ステートフルなトレースバッファリング、エラーおよびレイテンシ外れ値の100%テールベース保持、および正常トラフィックに対する決定論的ハッシュサンプリングを実装する、PythonベースのMLOps可観測性コスト管理ユーティリティ。
 
+### Automated OpenTelemetry Metrics & Trace Exemplar Linker :
+* **Project Name:** `metrics_exemplar_linker.py` : An MLOps observability utility in Python implementing OpenMetrics-compatible cumulative latency histograms linked directly to representative distributed `trace_id` exemplars for rapid root-cause drill-down.
+* **プロジェクト名:** `metrics_exemplar_linker.py` : 迅速な根本原因のドリルダウンのために、OpenMetrics互換の累積レイテンシヒストグラムを代表的な分散`trace_id`エグゼンプラーに直接リンクする、PythonベースのMLOps可観測性用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
