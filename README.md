@@ -196,6 +196,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `metrics_exemplar_linker.py` : An MLOps observability utility in Python implementing OpenMetrics-compatible cumulative latency histograms linked directly to representative distributed `trace_id` exemplars for rapid root-cause drill-down.
 * **プロジェクト名:** `metrics_exemplar_linker.py` : 迅速な根本原因のドリルダウンのために、OpenMetrics互換の累積レイテンシヒストグラムを代表的な分散`trace_id`エグゼンプラーに直接リンクする、PythonベースのMLOps可観測性用ユーティリティ。
 
+### Automated Structured Log Fingerprinter & Error Deduplicator :
+* **Project Name:** `log_anomaly_fingerprinter.py` : An MLOps observability and log-governance utility in Python implementing regex template extraction, SHA-256 error fingerprinting, and cooldown-based burst deduplication.
+* **プロジェクト名:** `log_anomaly_fingerprinter.py` : 正規表現テンプレート抽出、SHA-256エラーフィンガープリンティング、およびクールダウンベースのバースト重複排除を実装する、PythonベースのMLOps可観測性およびログ管理ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
