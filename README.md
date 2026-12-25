@@ -204,6 +204,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `alert_correlation_router.py` : An MLOps SRE and incident-automation utility in Python implementing service dependency topology graphs, BFS upstream alert inhibition, retroactive symptom consolidation, and escalation routing.
 * **プロジェクト名:** `alert_correlation_router.py` : サービス依存トポロジーグラフ、BFS上流アラート抑制、遡及的な症状統合、およびエスカレーションルーティングを実装する、PythonベースのMLOps SREおよびインシデント自動化用ユーティリティ。
 
+### Automated Post-Incident Timeline & Postmortem Generator :
+* **Project Name:** `postmortem_report_generator.py` : An MLOps SRE milestone utility in Python implementing chronological multi-source event reconstruction, TTD/TTM/TTR and error-budget impact calculations, and automated Markdown blameless postmortem generation.
+* **プロジェクト名:** `postmortem_report_generator.py` : 複数ソースのイベントの時系列再構成、TTD/TTM/TTRおよびエラーバジェット影響計算、およびMarkdown形式の非難なきポストモーテム自動生成を実装する、PythonベースのMLOps SREマイルストーン用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
