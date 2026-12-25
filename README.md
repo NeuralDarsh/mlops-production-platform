@@ -200,6 +200,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `log_anomaly_fingerprinter.py` : An MLOps observability and log-governance utility in Python implementing regex template extraction, SHA-256 error fingerprinting, and cooldown-based burst deduplication.
 * **プロジェクト名:** `log_anomaly_fingerprinter.py` : 正規表現テンプレート抽出、SHA-256エラーフィンガープリンティング、およびクールダウンベースのバースト重複排除を実装する、PythonベースのMLOps可観測性およびログ管理ユーティリティ。
 
+### Automated Alert Correlation & Root-Cause Suppression Engine :
+* **Project Name:** `alert_correlation_router.py` : An MLOps SRE and incident-automation utility in Python implementing service dependency topology graphs, BFS upstream alert inhibition, retroactive symptom consolidation, and escalation routing.
+* **プロジェクト名:** `alert_correlation_router.py` : サービス依存トポロジーグラフ、BFS上流アラート抑制、遡及的な症状統合、およびエスカレーションルーティングを実装する、PythonベースのMLOps SREおよびインシデント自動化用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
