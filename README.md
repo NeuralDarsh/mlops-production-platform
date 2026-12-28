@@ -212,6 +212,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `model_lineage_provenance.py` : An MLOps governance and reproducibility utility in Python implementing SHA-256 content-addressed artifact registration, acyclic DAG lineage linking, integrity verification, and bidirectional ancestry/blast-radius traversal.
 * **プロジェクト名:** `model_lineage_provenance.py` : SHA-256コンテンツアドレス指定のアーティファクト登録、非循環DAGリネージ連結、整合性検証、および双方向の系譜・影響範囲探索を実装する、PythonベースのMLOpsガバナンスおよび再現性確保用ユーティリティ。
 
+### Automated Schema Evolution & Data-Contract Validator :
+* **Project Name:** `schema_contract_validator.py` : An MLOps governance and data-integrity utility in Python implementing BACKWARD/FORWARD/FULL schema compatibility checks, safe type-widening rules, breaking-change detection, and runtime payload validation.
+* **プロジェクト名:** `schema_contract_validator.py` : BACKWARD/FORWARD/FULLスキーマ互換性チェック、安全な型拡張ルール、破壊的変更の検出、および実行時ペイロード検証を実装する、PythonベースのMLOpsガバナンスおよびデータ整合性確保用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
