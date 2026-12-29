@@ -216,6 +216,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `schema_contract_validator.py` : An MLOps governance and data-integrity utility in Python implementing BACKWARD/FORWARD/FULL schema compatibility checks, safe type-widening rules, breaking-change detection, and runtime payload validation.
 * **プロジェクト名:** `schema_contract_validator.py` : BACKWARD/FORWARD/FULLスキーマ互換性チェック、安全な型拡張ルール、破壊的変更の検出、および実行時ペイロード検証を実装する、PythonベースのMLOpsガバナンスおよびデータ整合性確保用ユーティリティ。
 
+### Automated Data-Quality Expectation Suite & Ingestion Gatekeeper :
+* **Project Name:** `data_quality_gatekeeper.py` : An MLOps governance and data-integrity utility in Python implementing expectation-based validation rules (completeness, numeric bounds, uniqueness, categorical domains) with severity-tiered quarantine decisions.
+* **プロジェクト名:** `data_quality_gatekeeper.py` : 重要度別の隔離判定を伴う期待値ベースの検証ルール（完全性、数値範囲、一意性、カテゴリ領域）を実装する、PythonベースのMLOpsガバナンスおよびデータ整合性確保用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
