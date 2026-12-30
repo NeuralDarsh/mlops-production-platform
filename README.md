@@ -220,6 +220,10 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `data_quality_gatekeeper.py` : An MLOps governance and data-integrity utility in Python implementing expectation-based validation rules (completeness, numeric bounds, uniqueness, categorical domains) with severity-tiered quarantine decisions.
 * **プロジェクト名:** `data_quality_gatekeeper.py` : 重要度別の隔離判定を伴う期待値ベースの検証ルール（完全性、数値範囲、一意性、カテゴリ領域）を実装する、PythonベースのMLOpsガバナンスおよびデータ整合性確保用ユーティリティ。
 
+### Automated PII Detection, Masking & Tokenization Scrubber :
+* **Project Name:** `pii_privacy_scrubber.py` : An MLOps governance and privacy-compliance utility in Python implementing regex and Luhn-checksum PII detection, configurable redaction/masking/salted SHA-256 tokenization, and recursive audit reporting.
+* **プロジェクト名:** `pii_privacy_scrubber.py` : 正規表現およびLuhnチェックサムによるPII検出、設定可能な伏字・マスキング・ソルト付きSHA-256トークン化、および再帰的な監査レポートを実装する、PythonベースのMLOpsガバナンスおよびプライバシー準拠用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
