@@ -224,6 +224,14 @@ The architecture emphasizes end-to-end reliability, asynchronous data pipelining
 * **Project Name:** `pii_privacy_scrubber.py` : An MLOps governance and privacy-compliance utility in Python implementing regex and Luhn-checksum PII detection, configurable redaction/masking/salted SHA-256 tokenization, and recursive audit reporting.
 * **プロジェクト名:** `pii_privacy_scrubber.py` : 正規表現およびLuhnチェックサムによるPII検出、設定可能な伏字・マスキング・ソルト付きSHA-256トークン化、および再帰的な監査レポートを実装する、PythonベースのMLOpsガバナンスおよびプライバシー準拠用ユーティリティ。
 
+### Automated Model Card & Compliance Dossier Generator :
+* **Project Name:** `model_card_generator.py` : An MLOps governance and release-documentation utility in Python implementing standardized Model Card schemas, completeness and upstream gate validation, and dual JSON/Markdown dossier export.
+* **プロジェクト名:** `model_card_generator.py` : 標準化されたモデルカードスキーマ、完全性および上流ゲート検証、ならびにJSON/Markdown両形式のコンプライアンス文書エクスポートを実装する、PythonベースのMLOpsガバナンスおよびリリース文書化用ユーティリティ。
+
+### Automated Hash-Chained Immutable Audit Ledger :
+* **Project Name:** `immutable_audit_ledger.py` : An MLOps governance and compliance utility in Python implementing an append-only SHA-256 hash-chained audit ledger, full-chain tamper verification, and filtered event queries.
+* **プロジェクト名:** `immutable_audit_ledger.py` : 追記専用のSHA-256ハッシュチェーン監査台帳、全チェーン改ざん検証、および条件付きイベント検索を実装する、PythonベースのMLOpsガバナンスおよびコンプライアンス用ユーティリティ。
+
 ---
 
 ## 🚀 Getting Started / 実行方法
